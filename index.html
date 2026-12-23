@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Street Handball</title>
+<style>
+  html,body{margin:0;background:#0c0e1a;color:#e8e8f0;font:15px/1.5 system-ui,sans-serif;text-align:center}
+  #cornice{width:min(96vw,calc(82vh*10/7));aspect-ratio:10/7;margin:10px auto}
+  kbd{border:1px solid #667;border-radius:4px;padding:0 6px}
+  p{margin:6px 12px}
+</style>
+<div id="cornice"><div id="gioco"></div></div>
+<p>Tastiera: frecce per muoverti, <kbd>S</kbd> scatto e tiro speciale (barra piena), <kbd>X</kbd> e <kbd>Z</kbd> per tirare e passare, <kbd>Invio</kbd> start.</p>
+<p>Va anche col pad. Sul telefono compaiono i tasti a schermo: giralo in orizzontale.</p>
+<script>
+  EJS_player = "#gioco";
+  EJS_core = "segaMD";
+  EJS_gameUrl = "street-handball.md";
+  EJS_gameName = "Street Handball";
+  EJS_pathtodata = "https://cdn.emulatorjs.org/stable/data/";
+  EJS_startOnLoaded = false;
+  EJS_color = "#c0302a";
+  EJS_language = "it-IT";
+</script>
+<script src="https://cdn.emulatorjs.org/stable/data/loader.js"></script>
